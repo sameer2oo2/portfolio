@@ -1,0 +1,4 @@
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+img/portfolio/Website/*.mp4 filter=lfs diff=lfs merge=lfs -text
+img/portfolio.zip filter=lfs diff=lfs merge=lfs -text

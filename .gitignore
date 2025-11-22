@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+vendor/
+
+# build outputs
+dist/
+build/
+out/
+
+# environment
+.env
+.env.local
+
+# logs
+*.log
+
+# system files
+.DS_Store
+Thumbs.db
